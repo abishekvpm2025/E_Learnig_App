@@ -1,0 +1,10 @@
+
+import express from 'express'
+import { signup } from '../controller/authcontroller.js';
+
+const route = express.Router()
+
+route.post("/signup",signup)
+
+
+export default route;
